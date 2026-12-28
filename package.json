@@ -1,7 +1,7 @@
 {
   "name": "multi-cam-view",
   "productName": "MultiCamView",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Shows two USB microscopes side by side to set the X0/Y0 point of a CNC mill",
   "author": "Thomas Blankschein",
   "license": "GPL-3.0-or-later",

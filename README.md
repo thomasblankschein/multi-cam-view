@@ -19,6 +19,17 @@ so it can also be built for Linux and macOS. It has only been tested on Windows.
 - User interface in English and German, switchable at the top right
 - All settings are saved; unplugged cameras resume when they are plugged in again
 
+## Download
+
+The [latest release](https://github.com/thomasblankschein/multi-cam-view/releases/latest)
+contains two files for Windows:
+
+- `MultiCamView-<version>-portable.exe` runs without installation
+- `MultiCamView-<version>-setup.exe` installs the app for the current user
+
+The files are not digitally signed, so Windows may show a warning at the first
+start.
+
 ## Operation
 
 | Action | Effect |

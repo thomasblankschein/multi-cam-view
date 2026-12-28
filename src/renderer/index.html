@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src 'self' blob: mediastream:">
+  <title>MultiCamView</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MultiCamView</h1>
+    <label><input type="checkbox" id="show-crosshair"> <span data-i18n="crosshair"></span></label>
+    <input type="color" id="crosshair-color" data-i18n-title="color">
+    <label data-i18n-title="lockHint"><input type="checkbox" id="lock-crosshair"> <span data-i18n="lock"></span></label>
+    <label data-i18n-title="onTopHint"><input type="checkbox" id="always-on-top"> <span data-i18n="onTop"></span></label>
+    <button type="button" id="fullscreen" data-i18n="fullscreen"></button>
+    <div class="languages" role="group" data-i18n-title="language">
+      <button type="button" data-language="en" title="English">EN</button>
+      <button type="button" data-language="de" title="Deutsch">DE</button>
+    </div>
+  </header>
+  <main></main>
+  <footer data-i18n="help"></footer>
+
+  <template id="pane-template">
+    <section class="pane">
+      <div class="toolbar">
+        <h2></h2>
+        <select class="camera" data-i18n-title="camera"></select>
+        <select class="resolution" data-i18n-title="resolution"></select>
+      </div>
+      <div class="stage" tabindex="0">
+        <video autoplay muted playsinline></video>
+        <div class="crosshair" aria-hidden="true">
+          <div class="horizontal"></div>
+          <div class="vertical"></div>
+        </div>
+        <p class="message" role="status"></p>
+        <span class="info"></span>
+      </div>
+      <div class="toolbar">
+        <button type="button" class="rotate" data-i18n-title="rotate">⟳ 90°</button>
+        <button type="button" class="flip-h" data-i18n-title="flipH">⇆</button>
+        <button type="button" class="flip-v" data-i18n-title="flipV">⇅</button>
+        <input type="range" class="zoom" data-i18n-title="zoom">
+        <output class="zoom-value"></output>
+        <button type="button" class="reset-view" data-i18n="resetView"></button>
+        <button type="button" class="center-crosshair" data-i18n="centerCrosshair"></button>
+      </div>
+    </section>
+  </template>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>

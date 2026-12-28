@@ -1,0 +1,46 @@
+{
+  "name": "multi-cam-view",
+  "productName": "MultiCamView",
+  "version": "0.1.0",
+  "description": "Shows two USB microscopes side by side to set the X0/Y0 point of a CNC mill",
+  "author": "Thomas Blankschein",
+  "private": true,
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --publish never"
+  },
+  "build": {
+    "appId": "de.blankschein.multicamview",
+    "files": [
+      "src/**/*"
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ]
+    },
+    "portable": {
+      "artifactName": "${productName}-${version}-portable.${ext}"
+    },
+    "nsis": {
+      "artifactName": "${productName}-${version}-setup.${ext}"
+    },
+    "mac": {
+      "target": "dmg",
+      "extendInfo": {
+        "NSCameraUsageDescription": "MultiCamView shows the live images of your cameras."
+      }
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "Utility"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}

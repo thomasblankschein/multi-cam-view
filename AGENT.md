@@ -6,6 +6,7 @@ MultiCamView ist eine Windows-App zur Anzeige mehrerer USB-Kameras.
 
 - Die Konversationssprache mit Thomas ist Deutsch.
 - Die Projektsprache für Code ist Englisch.
+- Die Dokumentation erfolgt auf Englisch.
 
 ## Bedienoberfläche
 

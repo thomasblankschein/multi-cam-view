@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "description": "Shows two USB microscopes side by side to set the X0/Y0 point of a CNC mill",
   "author": "Thomas Blankschein",
+  "license": "GPL-3.0-or-later",
   "private": true,
   "main": "src/main.js",
   "scripts": {
@@ -14,7 +15,8 @@
   "build": {
     "appId": "de.blankschein.multicamview",
     "files": [
-      "src/**/*"
+      "src/**/*",
+      "LICENSE"
     ],
     "win": {
       "target": [

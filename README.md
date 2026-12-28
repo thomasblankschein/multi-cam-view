@@ -72,3 +72,13 @@ npx electron . --use-fake-device-for-media-stream=device-count=2
 | `src/renderer/camera-pane.mjs` | One live image with its controls |
 | `src/renderer/geometry.mjs` | Conversion between image and screen coordinates |
 | `src/renderer/i18n.mjs` | English and German texts |
+
+## License
+
+Copyright (C) 2026 Thomas Blankschein
+
+MultiCamView is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. It is distributed without any warranty. See [LICENSE](LICENSE) for
+details.
